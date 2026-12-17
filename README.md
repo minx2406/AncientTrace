@@ -114,3 +114,6 @@ with AI-assisted coding.
 ## License
 
 MIT License
+## Live Application
+
+[Launch AncientTrace](https://ancienttrace-minx.streamlit.app)
